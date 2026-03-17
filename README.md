@@ -72,13 +72,9 @@ Bee Player is a Flutter-based multimedia application designed to play both audio
 lib/
 
  ├── models/        # Hive models (Song, Video, Playlist)
-
  ├── controllers/   # Business logic
-
  ├── views/         # UI screens
-
  ├── widgets/       # Reusable components
-
  └── main.dart      # Entry point
 
 ```
