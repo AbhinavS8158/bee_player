@@ -30,7 +30,8 @@ class _MusicScreenState extends State<MusicScreen> {
 
     Hive.openBox<SongHive>('songs').then((box) {
       songBox = box;
-      _updateLastPlayed(currentSong); // Update last played when the screen is opened
+      _updateLastPlayed(
+          currentSong); // Update last played when the screen is opened
     });
   }
 
@@ -39,7 +40,6 @@ class _MusicScreenState extends State<MusicScreen> {
     advancedPlayer.dispose();
     super.dispose();
   }
-
 
   void _updateLastPlayed(SongHive song) async {
     song.lastPlayed = DateTime.now(); // Set the current time as last played
@@ -91,20 +91,17 @@ class _MusicScreenState extends State<MusicScreen> {
         children: [
           CircleAvatar(
             radius: 150,
-            child: Image.network(
-              "https://www.musicscreen.co.uk/index_files/stacks-image-df211a1-800x800.jpg",
-              fit: BoxFit.fill,
-            ),
+            backgroundImage: AssetImage("assets/stacks-image-df211a1-800x800.jpg"),
           ),
           const SizedBox(height: 40),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 30),
             child: Text(
               currentSong.title,
-               style: GoogleFonts.eduVicWaNtBeginner(
-      color: Colors.purple,
-      fontSize: 20,
-    ),
+              style: GoogleFonts.eduVicWaNtBeginner(
+                color: Colors.purple,
+                fontSize: 20,
+              ),
               textAlign: TextAlign.center,
             ),
           ),
@@ -116,7 +113,8 @@ class _MusicScreenState extends State<MusicScreen> {
             onSongChanged: (int value) {
               setState(() {
                 currentSong = widget.songs[value];
-                _updateLastPlayed(currentSong); // Update last played when the song changes
+                _updateLastPlayed(
+                    currentSong); // Update last played when the song changes
               });
             },
           ),

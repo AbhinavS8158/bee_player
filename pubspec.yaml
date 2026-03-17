@@ -45,7 +45,9 @@ dependencies:
   video_player: ^2.9.1
   share_plus: ^10.0.0
   google_fonts: ^6.2.1
-  flutter_launcher_icons: ^0.13.1
+  flutter_launcher_icons: ^0.14.4
+ 
+
   
  
  
@@ -57,10 +59,11 @@ dev_dependencies:
   build_runner: ^2.4.9
   flutter_test:
     sdk: flutter
-flutter_launcher_icons:
-  android: "launcher_icon"
-  ios: true
-  image_path: "assets/logo.jpg"
+  flutter_launcher_icons: ^0.14.4
+flutter_icons: 
+  android: true
+  image_path: assets/logo.jpg
+
 
 
   # The "flutter_lints" package below contains a set of recommended lints to
@@ -81,6 +84,7 @@ flutter:
   assets:
   - assets/music (1).png
   - assets/logo.jpg
+  - assets/stacks-image-df211a1-800x800.jpg
 
 
   # An image asset can refer to one or more resolution-specific "variants", see
